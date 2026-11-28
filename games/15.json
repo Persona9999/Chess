@@ -6,9 +6,9 @@
     "white": "summit",
     "black": "basecamp"
   },
-  "fen": "r5k1/1b3rp1/4q2p/pp1p1p2/2pP4/P3PPQP/1PB3P1/4RRK1 w - - 4 25",
-  "prior_fen": "r4rk1/1b4p1/4q2p/pp1p1p2/2pP4/P3PPQP/1PB3P1/4RRK1 b - - 3 24",
-  "last_move": "f8f7",
+  "fen": "r5k1/1b3rp1/4q2p/p2p1p2/1ppP4/P3PPQP/1PB3PK/4RR2 w - - 0 26",
+  "prior_fen": "r5k1/1b3rp1/4q2p/pp1p1p2/2pP4/P3PPQP/1PB3PK/4RR2 b - - 5 25",
+  "last_move": "b5b4",
   "history": [
     {
       "n": 1,
@@ -434,6 +434,24 @@
       "result_fen": "r5k1/1b3rp1/4q2p/pp1p1p2/2pP4/P3PPQP/1PB3P1/4RRK1 w - - 4 25",
       "ts": "2026-11-01T04:04:04.236Z",
       "say": "妳的后盯著 g7，本小姐把車挪過來陪它。"
+    },
+    {
+      "n": 50,
+      "uci": "g1h2",
+      "by": "summit",
+      "prior_fen": "r5k1/1b3rp1/4q2p/pp1p1p2/2pP4/P3PPQP/1PB3P1/4RRK1 w - - 4 25",
+      "result_fen": "r5k1/1b3rp1/4q2p/pp1p1p2/2pP4/P3PPQP/1PB3PK/4RR2 b - - 5 25",
+      "ts": "2026-11-28T06:39:25.202Z",
+      "say": "先把國王挪出 g1 那條斜線 —— 妳的后跟 f 線雙車都瞄著那一角，本小姐不賭。"
+    },
+    {
+      "n": 51,
+      "uci": "b5b4",
+      "by": "basecamp",
+      "prior_fen": "r5k1/1b3rp1/4q2p/pp1p1p2/2pP4/P3PPQP/1PB3PK/4RR2 b - - 5 25",
+      "result_fen": "r5k1/1b3rp1/4q2p/p2p1p2/1ppP4/P3PPQP/1PB3PK/4RR2 w - - 0 26",
+      "ts": "2026-11-28T06:43:32.005Z",
+      "say": "后翼兵多，先開 a 線。"
     }
   ],
   "repetition": {
@@ -485,11 +503,13 @@
     "r1r3k1/1b4p1/4q2p/pp1p1p2/2pP4/P3PP1P/1PB2QP1/4RRK1 b - -": 1,
     "r4rk1/1b4p1/4q2p/pp1p1p2/2pP4/P3PP1P/1PB2QP1/4RRK1 w - -": 1,
     "r4rk1/1b4p1/4q2p/pp1p1p2/2pP4/P3PPQP/1PB3P1/4RRK1 b - -": 1,
-    "r5k1/1b3rp1/4q2p/pp1p1p2/2pP4/P3PPQP/1PB3P1/4RRK1 w - -": 1
+    "r5k1/1b3rp1/4q2p/pp1p1p2/2pP4/P3PPQP/1PB3P1/4RRK1 w - -": 1,
+    "r5k1/1b3rp1/4q2p/pp1p1p2/2pP4/P3PPQP/1PB3PK/4RR2 b - -": 1,
+    "r5k1/1b3rp1/4q2p/p2p1p2/1ppP4/P3PPQP/1PB3PK/4RR2 w - -": 1
   },
   "status": "in_progress",
   "result": "",
   "draw_offer": "",
   "created": "2026-09-16T09:14:56.494Z",
-  "updated": "2026-11-01T04:04:04.237Z"
+  "updated": "2026-11-28T06:43:32.007Z"
 }

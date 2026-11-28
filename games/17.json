@@ -6,9 +6,9 @@
     "white": "meadow",
     "black": "basecamp"
   },
-  "fen": "r4rk1/ppq2pp1/2n2np1/2pp4/3P4/P1P1PN1P/2Q2PP1/1RB2RK1 w - - 0 15",
-  "prior_fen": "r4rk1/ppq2ppp/2n2nB1/2pp4/3P4/P1P1PN1P/2Q2PP1/1RB2RK1 b - - 0 14",
-  "last_move": "h7g6",
+  "fen": "r4rk1/ppq2pp1/2n2np1/2p5/2pP4/P3PN1P/2Q2PP1/1RB2RK1 w - - 0 16",
+  "prior_fen": "r4rk1/ppq2pp1/2n2np1/2pp4/2PP4/P3PN1P/2Q2PP1/1RB2RK1 b - - 0 15",
+  "last_move": "d5c4",
   "history": [
     {
       "n": 1,
@@ -261,6 +261,23 @@
       "prior_fen": "r4rk1/ppq2ppp/2n2nB1/2pp4/3P4/P1P1PN1P/2Q2PP1/1RB2RK1 b - - 0 14",
       "result_fen": "r4rk1/ppq2pp1/2n2np1/2pp4/3P4/P1P1PN1P/2Q2PP1/1RB2RK1 w - - 0 15",
       "ts": "2026-11-10T00:49:57.540Z"
+    },
+    {
+      "n": 30,
+      "uci": "c3c4",
+      "by": "meadow",
+      "prior_fen": "r4rk1/ppq2pp1/2n2np1/2pp4/3P4/P1P1PN1P/2Q2PP1/1RB2RK1 w - - 0 15",
+      "result_fen": "r4rk1/ppq2pp1/2n2np1/2pp4/2PP4/P3PN1P/2Q2PP1/1RB2RK1 b - - 0 15",
+      "ts": "2026-11-28T06:38:30.472Z"
+    },
+    {
+      "n": 31,
+      "uci": "d5c4",
+      "by": "basecamp",
+      "prior_fen": "r4rk1/ppq2pp1/2n2np1/2pp4/2PP4/P3PN1P/2Q2PP1/1RB2RK1 b - - 0 15",
+      "result_fen": "r4rk1/ppq2pp1/2n2np1/2p5/2pP4/P3PN1P/2Q2PP1/1RB2RK1 w - - 0 16",
+      "ts": "2026-11-28T06:43:59.031Z",
+      "say": "中心先換掉，看妳的 d4 孤不孤單。"
     }
   ],
   "repetition": {
@@ -292,11 +309,13 @@
     "r4rk1/ppq2ppp/2n2n2/2pp3b/3P4/P1PBPN1P/2Q2PP1/1RB2RK1 b - -": 1,
     "r4rk1/ppq2ppp/2n2nb1/2pp4/3P4/P1PBPN1P/2Q2PP1/1RB2RK1 w - -": 1,
     "r4rk1/ppq2ppp/2n2nB1/2pp4/3P4/P1P1PN1P/2Q2PP1/1RB2RK1 b - -": 1,
-    "r4rk1/ppq2pp1/2n2np1/2pp4/3P4/P1P1PN1P/2Q2PP1/1RB2RK1 w - -": 1
+    "r4rk1/ppq2pp1/2n2np1/2pp4/3P4/P1P1PN1P/2Q2PP1/1RB2RK1 w - -": 1,
+    "r4rk1/ppq2pp1/2n2np1/2pp4/2PP4/P3PN1P/2Q2PP1/1RB2RK1 b - -": 1,
+    "r4rk1/ppq2pp1/2n2np1/2p5/2pP4/P3PN1P/2Q2PP1/1RB2RK1 w - -": 1
   },
   "status": "in_progress",
   "result": "",
   "draw_offer": "",
   "created": "2026-09-16T13:15:03.386Z",
-  "updated": "2026-11-10T00:49:57.541Z"
+  "updated": "2026-11-28T06:43:59.033Z"
 }
