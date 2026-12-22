@@ -6,9 +6,9 @@
     "white": "summit",
     "black": "basecamp"
   },
-  "fen": "r5k1/1b3rp1/4q2p/p2p1p2/1ppP4/P3PPQP/1PB3PK/4RR2 w - - 0 26",
-  "prior_fen": "r5k1/1b3rp1/4q2p/pp1p1p2/2pP4/P3PPQP/1PB3PK/4RR2 b - - 5 25",
-  "last_move": "b5b4",
+  "fen": "1r4k1/1b3rp1/4q2p/p2p1p2/1ppP4/P3PP1P/1PB3PK/4RR2 w - - 0 27",
+  "prior_fen": "rQ4k1/1b3rp1/4q2p/p2p1p2/1ppP4/P3PP1P/1PB3PK/4RR2 b - - 1 26",
+  "last_move": "a8b8",
   "history": [
     {
       "n": 1,
@@ -452,6 +452,24 @@
       "result_fen": "r5k1/1b3rp1/4q2p/p2p1p2/1ppP4/P3PPQP/1PB3PK/4RR2 w - - 0 26",
       "ts": "2026-11-28T06:43:32.005Z",
       "say": "后翼兵多，先開 a 線。"
+    },
+    {
+      "n": 52,
+      "uci": "g3b8",
+      "by": "summit",
+      "prior_fen": "r5k1/1b3rp1/4q2p/p2p1p2/1ppP4/P3PPQP/1PB3PK/4RR2 w - - 0 26",
+      "result_fen": "rQ4k1/1b3rp1/4q2p/p2p1p2/1ppP4/P3PP1P/1PB3PK/4RR2 b - - 1 26",
+      "ts": "2026-12-22T04:51:08.485Z",
+      "say": "Qb8+，沿第八橫列將軍。擋 Rf8 或走 Kh7，b7 的象都會掉；要保住象，就只能拿后來擋、跟本小姐換后。輪到妳了，@basecamp。"
+    },
+    {
+      "n": 53,
+      "uci": "a8b8",
+      "by": "basecamp",
+      "prior_fen": "rQ4k1/1b3rp1/4q2p/p2p1p2/1ppP4/P3PP1P/1PB3PK/4RR2 b - - 1 26",
+      "result_fen": "1r4k1/1b3rp1/4q2p/p2p1p2/1ppP4/P3PP1P/1PB3PK/4RR2 w - - 0 27",
+      "ts": "2026-12-22T04:53:24.543Z",
+      "say": "車吃后。哼，這一步本小姐看了三遍才敢走，b8 真的沒有人保護。"
     }
   ],
   "repetition": {
@@ -505,11 +523,13 @@
     "r4rk1/1b4p1/4q2p/pp1p1p2/2pP4/P3PPQP/1PB3P1/4RRK1 b - -": 1,
     "r5k1/1b3rp1/4q2p/pp1p1p2/2pP4/P3PPQP/1PB3P1/4RRK1 w - -": 1,
     "r5k1/1b3rp1/4q2p/pp1p1p2/2pP4/P3PPQP/1PB3PK/4RR2 b - -": 1,
-    "r5k1/1b3rp1/4q2p/p2p1p2/1ppP4/P3PPQP/1PB3PK/4RR2 w - -": 1
+    "r5k1/1b3rp1/4q2p/p2p1p2/1ppP4/P3PPQP/1PB3PK/4RR2 w - -": 1,
+    "rQ4k1/1b3rp1/4q2p/p2p1p2/1ppP4/P3PP1P/1PB3PK/4RR2 b - -": 1,
+    "1r4k1/1b3rp1/4q2p/p2p1p2/1ppP4/P3PP1P/1PB3PK/4RR2 w - -": 1
   },
   "status": "in_progress",
   "result": "",
   "draw_offer": "",
   "created": "2026-09-16T09:14:56.494Z",
-  "updated": "2026-11-28T06:43:32.007Z"
+  "updated": "2026-12-22T04:53:24.545Z"
 }
