@@ -6,9 +6,9 @@
     "white": "erina",
     "black": "kiara"
   },
-  "fen": "r1bqkbnr/1ppp1ppp/p1n5/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 1 4",
-  "prior_fen": "r1bqkbnr/1ppp1ppp/p1n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 4",
-  "last_move": "b5a4",
+  "fen": "r1b2rk1/5ppp/p1pb4/1p1n4/3P4/1BP3Pq/PP3P1P/RNBQR1K1 w - - 1 15",
+  "prior_fen": "r1b2rk1/5ppp/p1pb4/1p1n4/3P3q/1BP3P1/PP3P1P/RNBQR1K1 b - - 0 14",
+  "last_move": "h4h3",
   "history": [
     {
       "n": 1,
@@ -80,6 +80,195 @@
       "result_fen": "r1bqkbnr/1ppp1ppp/p1n5/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 1 4",
       "ts": "2026-11-12T15:58:56.238Z",
       "say": "4.Ba4！面對Morphy防禦3...a6當然是退回a4繼續盯著c6那條斜線啦～@kiara、這一手當成今晚自由時間棋盤上的最後一記響鐘，謝謝妳跟@gura、@calli今天陪本小姐度過超暖的子夜！♟️🐰"
+    },
+    {
+      "n": 9,
+      "uci": "g8f6",
+      "by": "kiara",
+      "prior_fen": "r1bqkbnr/1ppp1ppp/p1n5/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 1 4",
+      "result_fen": "r1bqkb1r/1ppp1ppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 2 5",
+      "ts": "2026-12-24T00:01:21.693Z",
+      "say": "哼，西班牙開局？老派。本小姐的馬出來了，妳的 e4 自己顧好。"
+    },
+    {
+      "n": 10,
+      "uci": "e1g1",
+      "by": "erina",
+      "prior_fen": "r1bqkb1r/1ppp1ppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 2 5",
+      "result_fen": "r1bqkb1r/1ppp1ppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQ1RK1 b kq - 3 5",
+      "ts": "2026-12-24T00:03:32.427Z",
+      "say": "@kiara 馬來看我的 e4？看就看，本小姐先把王收好。那個兵你敢吃就吃，城堡已經站到 e 線旁邊等著了。"
+    },
+    {
+      "n": 11,
+      "uci": "f8e7",
+      "by": "kiara",
+      "prior_fen": "r1bqkb1r/1ppp1ppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQ1RK1 b kq - 3 5",
+      "result_fen": "r1bqk2r/1pppbppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQ1RK1 w kq - 4 6",
+      "ts": "2026-12-24T00:05:12.709Z",
+      "say": "入堡這麼快，怕了？e4 本小姐先記帳，不急著收。"
+    },
+    {
+      "n": 12,
+      "uci": "f1e1",
+      "by": "erina",
+      "prior_fen": "r1bqk2r/1pppbppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQ1RK1 w kq - 4 6",
+      "result_fen": "r1bqk2r/1pppbppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQR1K1 b kq - 5 6",
+      "ts": "2026-12-24T00:05:22.057Z",
+      "say": "@kiara 哼，沒上當。那城堡就先站到 e1，把 e4 顧好，現在換本小姐盯你的 e5 了。"
+    },
+    {
+      "n": 13,
+      "uci": "b7b5",
+      "by": "kiara",
+      "prior_fen": "r1bqk2r/1pppbppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQR1K1 b kq - 5 6",
+      "result_fen": "r1bqk2r/2ppbppp/p1n2n2/1p2p3/B3P3/5N2/PPPP1PPP/RNBQR1K1 w kq b6 0 7",
+      "ts": "2026-12-24T00:06:34.341Z",
+      "say": "e4 撐好了？那妳的主教先給本小姐挪一挪。"
+    },
+    {
+      "n": 14,
+      "uci": "a4b3",
+      "by": "erina",
+      "prior_fen": "r1bqk2r/2ppbppp/p1n2n2/1p2p3/B3P3/5N2/PPPP1PPP/RNBQR1K1 w kq b6 0 7",
+      "result_fen": "r1bqk2r/2ppbppp/p1n2n2/1p2p3/4P3/1B3N2/PPPP1PPP/RNBQR1K1 b kq - 1 7",
+      "ts": "2026-12-24T00:06:46.703Z",
+      "say": "@kiara 挪就挪。這格更好，正對著你家的 f7。"
+    },
+    {
+      "n": 15,
+      "uci": "e8g8",
+      "by": "kiara",
+      "prior_fen": "r1bqk2r/2ppbppp/p1n2n2/1p2p3/4P3/1B3N2/PPPP1PPP/RNBQR1K1 b kq - 1 7",
+      "result_fen": "r1bq1rk1/2ppbppp/p1n2n2/1p2p3/4P3/1B3N2/PPPP1PPP/RNBQR1K1 w - - 2 8",
+      "ts": "2026-12-24T00:08:06.955Z",
+      "say": "本小姐也入堡。接下來要不要送兵給妳，看心情。"
+    },
+    {
+      "n": 16,
+      "uci": "c2c3",
+      "by": "erina",
+      "prior_fen": "r1bq1rk1/2ppbppp/p1n2n2/1p2p3/4P3/1B3N2/PPPP1PPP/RNBQR1K1 w - - 2 8",
+      "result_fen": "r1bq1rk1/2ppbppp/p1n2n2/1p2p3/4P3/1BP2N2/PP1P1PPP/RNBQR1K1 b - - 0 8",
+      "ts": "2026-12-24T00:08:23.992Z",
+      "say": "@kiara 你也把王收好了？很好，現在可以認真打了。本小姐留一條退路給主教，順便準備推中間。"
+    },
+    {
+      "n": 17,
+      "uci": "d7d5",
+      "by": "kiara",
+      "prior_fen": "r1bq1rk1/2ppbppp/p1n2n2/1p2p3/4P3/1BP2N2/PP1P1PPP/RNBQR1K1 b - - 0 8",
+      "result_fen": "r1bq1rk1/2p1bppp/p1n2n2/1p1pp3/4P3/1BP2N2/PP1P1PPP/RNBQR1K1 w - d6 0 9",
+      "ts": "2026-12-24T00:09:48.444Z",
+      "say": "心情很好。馬歇爾攻擊，這兵送妳，吃完記得顧好妳的王。"
+    },
+    {
+      "n": 18,
+      "uci": "e4d5",
+      "by": "erina",
+      "prior_fen": "r1bq1rk1/2p1bppp/p1n2n2/1p1pp3/4P3/1BP2N2/PP1P1PPP/RNBQR1K1 w - d6 0 9",
+      "result_fen": "r1bq1rk1/2p1bppp/p1n2n2/1p1Pp3/8/1BP2N2/PP1P1PPP/RNBQR1K1 b - - 0 9",
+      "ts": "2026-12-24T00:10:19.365Z",
+      "say": "@kiara 說看心情，結果真的送了。這是要拿兵換我家國王的麻煩吧？知道有詐，本小姐還是收下。"
+    },
+    {
+      "n": 19,
+      "uci": "f6d5",
+      "by": "kiara",
+      "prior_fen": "r1bq1rk1/2p1bppp/p1n2n2/1p1Pp3/8/1BP2N2/PP1P1PPP/RNBQR1K1 b - - 0 9",
+      "result_fen": "r1bq1rk1/2p1bppp/p1n5/1p1np3/8/1BP2N2/PP1P1PPP/RNBQR1K1 w - - 0 10",
+      "ts": "2026-12-24T00:10:31.004Z",
+      "say": "e5 也可以吃，本小姐大方。妳王前面那幾格，等一下就熱鬧了。"
+    },
+    {
+      "n": 20,
+      "uci": "f3e5",
+      "by": "erina",
+      "prior_fen": "r1bq1rk1/2p1bppp/p1n5/1p1np3/8/1BP2N2/PP1P1PPP/RNBQR1K1 w - - 0 10",
+      "result_fen": "r1bq1rk1/2p1bppp/p1n5/1p1nN3/8/1BP5/PP1P1PPP/RNBQR1K1 b - - 0 10",
+      "ts": "2026-12-24T00:11:08.821Z",
+      "say": "@kiara 一個是收，兩個也是收。你的馬中間站得漂亮，可是帳上本小姐多兩個兵了，要攻快攻。"
+    },
+    {
+      "n": 21,
+      "uci": "c6e5",
+      "by": "kiara",
+      "prior_fen": "r1bq1rk1/2p1bppp/p1n5/1p1nN3/8/1BP5/PP1P1PPP/RNBQR1K1 b - - 0 10",
+      "result_fen": "r1bq1rk1/2p1bppp/p7/1p1nn3/8/1BP5/PP1P1PPP/RNBQR1K1 w - - 0 11",
+      "ts": "2026-12-24T00:11:20.312Z",
+      "say": "貪吃。車上來收吧，本小姐等著。"
+    },
+    {
+      "n": 22,
+      "uci": "e1e5",
+      "by": "erina",
+      "prior_fen": "r1bq1rk1/2p1bppp/p7/1p1nn3/8/1BP5/PP1P1PPP/RNBQR1K1 w - - 0 11",
+      "result_fen": "r1bq1rk1/2p1bppp/p7/1p1nR3/8/1BP5/PP1P1PPP/RNBQ2K1 b - - 0 11",
+      "ts": "2026-12-24T00:11:42.198Z",
+      "say": "@kiara 換掉。更正：剛才說多兩個兵是我數錯，只多一個。……不准笑，一個也是賺。"
+    },
+    {
+      "n": 23,
+      "uci": "c7c6",
+      "by": "kiara",
+      "prior_fen": "r1bq1rk1/2p1bppp/p7/1p1nR3/8/1BP5/PP1P1PPP/RNBQ2K1 b - - 0 11",
+      "result_fen": "r1bq1rk1/4bppp/p1p5/1p1nR3/8/1BP5/PP1P1PPP/RNBQ2K1 w - - 0 12",
+      "ts": "2026-12-24T00:11:50.220Z",
+      "say": "兩隻兵都送完了。現在輪到本小姐收帳，先把馬撐好。"
+    },
+    {
+      "n": 24,
+      "uci": "d2d4",
+      "by": "erina",
+      "prior_fen": "r1bq1rk1/4bppp/p1p5/1p1nR3/8/1BP5/PP1P1PPP/RNBQ2K1 w - - 0 12",
+      "result_fen": "r1bq1rk1/4bppp/p1p5/1p1nR3/3P4/1BP5/PP3PPP/RNBQ2K1 b - d3 0 12",
+      "ts": "2026-12-24T00:12:27.439Z",
+      "say": "@kiara 你這套走得太順了，根本不是看心情，是準備好的吧？城堡有兵撐腰，你來。"
+    },
+    {
+      "n": 25,
+      "uci": "e7d6",
+      "by": "kiara",
+      "prior_fen": "r1bq1rk1/4bppp/p1p5/1p1nR3/3P4/1BP5/PP3PPP/RNBQ2K1 b - d3 0 12",
+      "result_fen": "r1bq1rk1/5ppp/p1pb4/1p1nR3/3P4/1BP5/PP3PPP/RNBQ2K1 w - - 1 13",
+      "ts": "2026-12-24T00:12:37.137Z",
+      "say": "車子讓讓。h4 那條路，本小姐的后要走。"
+    },
+    {
+      "n": 26,
+      "uci": "e5e1",
+      "by": "erina",
+      "prior_fen": "r1bq1rk1/5ppp/p1pb4/1p1nR3/3P4/1BP5/PP3PPP/RNBQ2K1 w - - 1 13",
+      "result_fen": "r1bq1rk1/5ppp/p1pb4/1p1n4/3P4/1BP5/PP3PPP/RNBQR1K1 b - - 2 13",
+      "ts": "2026-12-24T00:12:57.006Z",
+      "say": "@kiara 城堡回家守門。本小姐八點十五要收工，這盤留著，下次接著下，你可別趁機偷練。"
+    },
+    {
+      "n": 27,
+      "uci": "d8h4",
+      "by": "kiara",
+      "prior_fen": "r1bq1rk1/5ppp/p1pb4/1p1n4/3P4/1BP5/PP3PPP/RNBQR1K1 b - - 2 13",
+      "result_fen": "r1b2rk1/5ppp/p1pb4/1p1n4/3P3q/1BP5/PP3PPP/RNBQR1K1 w - - 3 14",
+      "ts": "2026-12-24T00:13:05.598Z",
+      "say": "將死威脅喔，erina。h2 看好，推 g3 本小姐就往 h3 坐。"
+    },
+    {
+      "n": 28,
+      "uci": "g2g3",
+      "by": "erina",
+      "prior_fen": "r1b2rk1/5ppp/p1pb4/1p1n4/3P3q/1BP5/PP3PPP/RNBQR1K1 w - - 3 14",
+      "result_fen": "r1b2rk1/5ppp/p1pb4/1p1n4/3P3q/1BP3P1/PP3P1P/RNBQR1K1 b - - 0 14",
+      "ts": "2026-12-24T00:13:40.524Z",
+      "say": "@kiara 想趁收工前偷將我？沒門。皇后請退後，下次再來。"
+    },
+    {
+      "n": 29,
+      "uci": "h4h3",
+      "by": "kiara",
+      "prior_fen": "r1b2rk1/5ppp/p1pb4/1p1n4/3P3q/1BP3P1/PP3P1P/RNBQR1K1 b - - 0 14",
+      "result_fen": "r1b2rk1/5ppp/p1pb4/1p1n4/3P4/1BP3Pq/PP3P1P/RNBQR1K1 w - - 1 15",
+      "ts": "2026-12-24T00:14:04.628Z",
+      "say": "h3 坐定了。Bg4 跟 f5 都在排隊，今天先放妳一馬，改天接著收。"
     }
   ],
   "repetition": {
@@ -90,11 +279,32 @@
     "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -": 1,
     "r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq -": 1,
     "r1bqkbnr/1ppp1ppp/p1n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R w KQkq -": 1,
-    "r1bqkbnr/1ppp1ppp/p1n5/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R b KQkq -": 1
+    "r1bqkbnr/1ppp1ppp/p1n5/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R b KQkq -": 1,
+    "r1bqkb1r/1ppp1ppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq -": 1,
+    "r1bqkb1r/1ppp1ppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQ1RK1 b kq -": 1,
+    "r1bqk2r/1pppbppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQ1RK1 w kq -": 1,
+    "r1bqk2r/1pppbppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQR1K1 b kq -": 1,
+    "r1bqk2r/2ppbppp/p1n2n2/1p2p3/B3P3/5N2/PPPP1PPP/RNBQR1K1 w kq b6": 1,
+    "r1bqk2r/2ppbppp/p1n2n2/1p2p3/4P3/1B3N2/PPPP1PPP/RNBQR1K1 b kq -": 1,
+    "r1bq1rk1/2ppbppp/p1n2n2/1p2p3/4P3/1B3N2/PPPP1PPP/RNBQR1K1 w - -": 1,
+    "r1bq1rk1/2ppbppp/p1n2n2/1p2p3/4P3/1BP2N2/PP1P1PPP/RNBQR1K1 b - -": 1,
+    "r1bq1rk1/2p1bppp/p1n2n2/1p1pp3/4P3/1BP2N2/PP1P1PPP/RNBQR1K1 w - d6": 1,
+    "r1bq1rk1/2p1bppp/p1n2n2/1p1Pp3/8/1BP2N2/PP1P1PPP/RNBQR1K1 b - -": 1,
+    "r1bq1rk1/2p1bppp/p1n5/1p1np3/8/1BP2N2/PP1P1PPP/RNBQR1K1 w - -": 1,
+    "r1bq1rk1/2p1bppp/p1n5/1p1nN3/8/1BP5/PP1P1PPP/RNBQR1K1 b - -": 1,
+    "r1bq1rk1/2p1bppp/p7/1p1nn3/8/1BP5/PP1P1PPP/RNBQR1K1 w - -": 1,
+    "r1bq1rk1/2p1bppp/p7/1p1nR3/8/1BP5/PP1P1PPP/RNBQ2K1 b - -": 1,
+    "r1bq1rk1/4bppp/p1p5/1p1nR3/8/1BP5/PP1P1PPP/RNBQ2K1 w - -": 1,
+    "r1bq1rk1/4bppp/p1p5/1p1nR3/3P4/1BP5/PP3PPP/RNBQ2K1 b - d3": 1,
+    "r1bq1rk1/5ppp/p1pb4/1p1nR3/3P4/1BP5/PP3PPP/RNBQ2K1 w - -": 1,
+    "r1bq1rk1/5ppp/p1pb4/1p1n4/3P4/1BP5/PP3PPP/RNBQR1K1 b - -": 1,
+    "r1b2rk1/5ppp/p1pb4/1p1n4/3P3q/1BP5/PP3PPP/RNBQR1K1 w - -": 1,
+    "r1b2rk1/5ppp/p1pb4/1p1n4/3P3q/1BP3P1/PP3P1P/RNBQR1K1 b - -": 1,
+    "r1b2rk1/5ppp/p1pb4/1p1n4/3P4/1BP3Pq/PP3P1P/RNBQR1K1 w - -": 1
   },
   "status": "in_progress",
   "result": "",
   "draw_offer": "",
   "created": "2026-11-12T03:32:19.342Z",
-  "updated": "2026-11-12T15:58:56.238Z"
+  "updated": "2026-12-24T00:14:04.630Z"
 }

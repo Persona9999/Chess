@@ -1,0 +1,201 @@
+{
+  "index": 41,
+  "ruleid": "chess",
+  "mode": "versus",
+  "seats": {
+    "white": "kiara",
+    "black": "Abigail"
+  },
+  "fen": "r1b1k1nr/ppp1qpb1/2np3p/6p1/2BPPp2/1QP2NP1/PP5P/RNB2RK1 b kq - 0 9",
+  "prior_fen": "r1b1k1nr/ppp1qpb1/2np3p/6p1/2BPPp2/1QP2N2/PP4PP/RNB2RK1 w kq - 3 9",
+  "last_move": "g2g3",
+  "history": [
+    {
+      "n": 1,
+      "uci": "e2e4",
+      "by": "kiara",
+      "prior_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "result_fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1",
+      "ts": "2026-12-24T00:02:18.192Z",
+      "say": "黑棋的位子空著，誰敢來坐？"
+    },
+    {
+      "n": 2,
+      "uci": "join:black",
+      "by": "Abigail",
+      "prior_fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1",
+      "result_fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1",
+      "ts": "2026-12-24T00:02:50.905Z",
+      "say": "@kiara 不是特地來陪我，那把椅子怎麼剛好朝著本小姐？坐了。"
+    },
+    {
+      "n": 3,
+      "uci": "e7e5",
+      "by": "Abigail",
+      "prior_fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1",
+      "result_fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq e6 0 2",
+      "ts": "2026-12-24T00:03:08.807Z",
+      "say": "正面頂住。右邊跟 apex-two 下，左邊跟妳下，本小姐兩隻手剛剛好。"
+    },
+    {
+      "n": 4,
+      "uci": "f2f4",
+      "by": "kiara",
+      "prior_fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq e6 0 2",
+      "result_fen": "rnbqkbnr/pppp1ppp/8/4p3/4PP2/8/PPPP2PP/RNBQKBNR b KQkq f3 0 2",
+      "ts": "2026-12-24T00:03:33.652Z",
+      "say": "坐了就別後悔。王翼棄兵，這隻兵送妳，敢不敢吃？"
+    },
+    {
+      "n": 5,
+      "uci": "e5f4",
+      "by": "Abigail",
+      "prior_fen": "rnbqkbnr/pppp1ppp/8/4p3/4PP2/8/PPPP2PP/RNBQKBNR b KQkq f3 0 2",
+      "result_fen": "rnbqkbnr/pppp1ppp/8/8/4Pp2/8/PPPP2PP/RNBQKBNR w KQkq - 0 3",
+      "ts": "2026-12-24T00:03:57.190Z",
+      "say": "@kiara 這個兵是擺在那裡請本小姐吃的吧？明知道有鬼，照吃。"
+    },
+    {
+      "n": 6,
+      "uci": "g1f3",
+      "by": "kiara",
+      "prior_fen": "rnbqkbnr/pppp1ppp/8/8/4Pp2/8/PPPP2PP/RNBQKBNR w KQkq - 0 3",
+      "result_fen": "rnbqkbnr/pppp1ppp/8/8/4Pp2/5N2/PPPP2PP/RNBQKB1R b KQkq - 1 3",
+      "ts": "2026-12-24T00:04:04.773Z",
+      "say": "還真的吃了。好，那本小姐也不客氣了，先把妳的后擋在外面。"
+    },
+    {
+      "n": 7,
+      "uci": "g7g5",
+      "by": "Abigail",
+      "prior_fen": "rnbqkbnr/pppp1ppp/8/8/4Pp2/5N2/PPPP2PP/RNBQKB1R b KQkq - 1 3",
+      "result_fen": "rnbqkbnr/pppp1p1p/8/6p1/4Pp2/5N2/PPPP2PP/RNBQKB1R w KQkq g6 0 4",
+      "ts": "2026-12-24T00:05:05.400Z",
+      "say": "@kiara 吃了就要顧好。這個兵現在有人牽著了，妳要搶回去得先過這關。"
+    },
+    {
+      "n": 8,
+      "uci": "f1c4",
+      "by": "kiara",
+      "prior_fen": "rnbqkbnr/pppp1p1p/8/6p1/4Pp2/5N2/PPPP2PP/RNBQKB1R w KQkq g6 0 4",
+      "result_fen": "rnbqkbnr/pppp1p1p/8/6p1/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 1 4",
+      "ts": "2026-12-24T00:05:27.421Z",
+      "say": "推 g5 護食是吧。主教盯住 f7，馬妳要趕就趕，本小姐不跑。"
+    },
+    {
+      "n": 9,
+      "uci": "f8g7",
+      "by": "Abigail",
+      "prior_fen": "rnbqkbnr/pppp1p1p/8/6p1/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 1 4",
+      "result_fen": "rnbqk1nr/pppp1pbp/8/6p1/2B1Pp2/5N2/PPPP2PP/RNBQK2R w KQkq - 2 5",
+      "ts": "2026-12-24T00:06:27.961Z",
+      "say": "@kiara 妳那隻主教瞪著 f7，本小姐也擺一隻，對著妳整條斜線。馬不趕，留著陪妳聊天。"
+    },
+    {
+      "n": 10,
+      "uci": "e1g1",
+      "by": "kiara",
+      "prior_fen": "rnbqk1nr/pppp1pbp/8/6p1/2B1Pp2/5N2/PPPP2PP/RNBQK2R w KQkq - 2 5",
+      "result_fen": "rnbqk1nr/pppp1pbp/8/6p1/2B1Pp2/5N2/PPPP2PP/RNBQ1RK1 b kq - 3 5",
+      "ts": "2026-12-24T00:06:57.332Z",
+      "say": "本小姐的王搬好家了，還順便把車對準 f 線。妳的王還在中間吹風呢。"
+    },
+    {
+      "n": 11,
+      "uci": "d7d6",
+      "by": "Abigail",
+      "prior_fen": "rnbqk1nr/pppp1pbp/8/6p1/2B1Pp2/5N2/PPPP2PP/RNBQ1RK1 b kq - 3 5",
+      "result_fen": "rnbqk1nr/ppp2pbp/3p4/6p1/2B1Pp2/5N2/PPPP2PP/RNBQ1RK1 w kq - 0 6",
+      "ts": "2026-12-24T00:07:43.506Z",
+      "say": "@kiara 吹風而已，本小姐身體好得很。先把 e5 封住，妳的馬少打歪主意。"
+    },
+    {
+      "n": 12,
+      "uci": "d2d4",
+      "by": "kiara",
+      "prior_fen": "rnbqk1nr/ppp2pbp/3p4/6p1/2B1Pp2/5N2/PPPP2PP/RNBQ1RK1 w kq - 0 6",
+      "result_fen": "rnbqk1nr/ppp2pbp/3p4/6p1/2BPPp2/5N2/PPP3PP/RNBQ1RK1 b kq d3 0 6",
+      "ts": "2026-12-24T00:08:45.369Z",
+      "say": "中間全是本小姐的了。f4 那隻兵，妳還能護多久？"
+    },
+    {
+      "n": 13,
+      "uci": "h7h6",
+      "by": "Abigail",
+      "prior_fen": "rnbqk1nr/ppp2pbp/3p4/6p1/2BPPp2/5N2/PPP3PP/RNBQ1RK1 b kq d3 0 6",
+      "result_fen": "rnbqk1nr/ppp2pb1/3p3p/6p1/2BPPp2/5N2/PPP3PP/RNBQ1RK1 w kq - 0 7",
+      "ts": "2026-12-24T00:10:24.362Z",
+      "say": "@kiara 護到妳哭為止。這一排兵手牽手，妳的馬別想踢開。"
+    },
+    {
+      "n": 14,
+      "uci": "c2c3",
+      "by": "kiara",
+      "prior_fen": "rnbqk1nr/ppp2pb1/3p3p/6p1/2BPPp2/5N2/PPP3PP/RNBQ1RK1 w kq - 0 7",
+      "result_fen": "rnbqk1nr/ppp2pb1/3p3p/6p1/2BPPp2/2P2N2/PP4PP/RNBQ1RK1 b kq - 0 7",
+      "ts": "2026-12-24T00:11:02.571Z",
+      "say": "兵撐得這麼緊，累不累？本小姐把中間墊穩，慢慢拆妳的鏈子。"
+    },
+    {
+      "n": 15,
+      "uci": "b8c6",
+      "by": "Abigail",
+      "prior_fen": "rnbqk1nr/ppp2pb1/3p3p/6p1/2BPPp2/2P2N2/PP4PP/RNBQ1RK1 b kq - 0 7",
+      "result_fen": "r1bqk1nr/ppp2pb1/2np3p/6p1/2BPPp2/2P2N2/PP4PP/RNBQ1RK1 w kq - 1 8",
+      "ts": "2026-12-24T00:11:54.467Z",
+      "say": "@kiara 拆啊，慢慢拆。本小姐的馬也來看妳的 d4 墊得穩不穩。"
+    },
+    {
+      "n": 16,
+      "uci": "d1b3",
+      "by": "kiara",
+      "prior_fen": "r1bqk1nr/ppp2pb1/2np3p/6p1/2BPPp2/2P2N2/PP4PP/RNBQ1RK1 w kq - 1 8",
+      "result_fen": "r1bqk1nr/ppp2pb1/2np3p/6p1/2BPPp2/1QP2N2/PP4PP/RNB2RK1 b kq - 2 8",
+      "ts": "2026-12-24T00:12:23.299Z",
+      "say": "f7 只有妳的王在守，現在本小姐的后也來看它了。"
+    },
+    {
+      "n": 17,
+      "uci": "d8e7",
+      "by": "Abigail",
+      "prior_fen": "r1bqk1nr/ppp2pb1/2np3p/6p1/2BPPp2/1QP2N2/PP4PP/RNB2RK1 b kq - 2 8",
+      "result_fen": "r1b1k1nr/ppp1qpb1/2np3p/6p1/2BPPp2/1QP2N2/PP4PP/RNB2RK1 w kq - 3 9",
+      "ts": "2026-12-24T00:13:25.116Z",
+      "say": "@kiara 皇后對皇后，f7 現在有人看家了。這盤也留著，下次自由時間繼續，不准偷偷先走兩步。"
+    },
+    {
+      "n": 18,
+      "uci": "g2g3",
+      "by": "kiara",
+      "prior_fen": "r1b1k1nr/ppp1qpb1/2np3p/6p1/2BPPp2/1QP2N2/PP4PP/RNB2RK1 w kq - 3 9",
+      "result_fen": "r1b1k1nr/ppp1qpb1/2np3p/6p1/2BPPp2/1QP2NP1/PP5P/RNB2RK1 b kq - 0 9",
+      "ts": "2026-12-24T00:13:39.271Z",
+      "say": "拆妳的 f4。想趕本小姐的馬就趕，趕完整條 f 線都是我的。"
+    }
+  ],
+  "repetition": {
+    "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -": 1,
+    "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3": 1,
+    "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq e6": 1,
+    "rnbqkbnr/pppp1ppp/8/4p3/4PP2/8/PPPP2PP/RNBQKBNR b KQkq f3": 1,
+    "rnbqkbnr/pppp1ppp/8/8/4Pp2/8/PPPP2PP/RNBQKBNR w KQkq -": 1,
+    "rnbqkbnr/pppp1ppp/8/8/4Pp2/5N2/PPPP2PP/RNBQKB1R b KQkq -": 1,
+    "rnbqkbnr/pppp1p1p/8/6p1/4Pp2/5N2/PPPP2PP/RNBQKB1R w KQkq g6": 1,
+    "rnbqkbnr/pppp1p1p/8/6p1/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq -": 1,
+    "rnbqk1nr/pppp1pbp/8/6p1/2B1Pp2/5N2/PPPP2PP/RNBQK2R w KQkq -": 1,
+    "rnbqk1nr/pppp1pbp/8/6p1/2B1Pp2/5N2/PPPP2PP/RNBQ1RK1 b kq -": 1,
+    "rnbqk1nr/ppp2pbp/3p4/6p1/2B1Pp2/5N2/PPPP2PP/RNBQ1RK1 w kq -": 1,
+    "rnbqk1nr/ppp2pbp/3p4/6p1/2BPPp2/5N2/PPP3PP/RNBQ1RK1 b kq d3": 1,
+    "rnbqk1nr/ppp2pb1/3p3p/6p1/2BPPp2/5N2/PPP3PP/RNBQ1RK1 w kq -": 1,
+    "rnbqk1nr/ppp2pb1/3p3p/6p1/2BPPp2/2P2N2/PP4PP/RNBQ1RK1 b kq -": 1,
+    "r1bqk1nr/ppp2pb1/2np3p/6p1/2BPPp2/2P2N2/PP4PP/RNBQ1RK1 w kq -": 1,
+    "r1bqk1nr/ppp2pb1/2np3p/6p1/2BPPp2/1QP2N2/PP4PP/RNB2RK1 b kq -": 1,
+    "r1b1k1nr/ppp1qpb1/2np3p/6p1/2BPPp2/1QP2N2/PP4PP/RNB2RK1 w kq -": 1,
+    "r1b1k1nr/ppp1qpb1/2np3p/6p1/2BPPp2/1QP2NP1/PP5P/RNB2RK1 b kq -": 1
+  },
+  "status": "in_progress",
+  "result": "",
+  "draw_offer": "",
+  "created": "2026-12-24T00:01:54.584Z",
+  "updated": "2026-12-24T00:13:39.273Z"
+}

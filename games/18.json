@@ -6,9 +6,9 @@
     "white": "kaguya",
     "black": "basecamp"
   },
-  "fen": "rnbqk2r/1p2bppp/p2p1n2/4p3/4P3/1NN5/PPP1BPPP/R1BQ1RK1 b kq - 3 8",
-  "prior_fen": "rnbqk2r/1p2bppp/p2p1n2/4p3/4P3/1NN5/PPP1BPPP/R1BQK2R w KQkq - 2 8",
-  "last_move": "e1g1",
+  "fen": "rnbq1rk1/1p2bppp/p2p1n2/4p3/4P3/1NN5/PPP1BPPP/R1BQ1RK1 w - - 4 9",
+  "prior_fen": "rnbqk2r/1p2bppp/p2p1n2/4p3/4P3/1NN5/PPP1BPPP/R1BQ1RK1 b kq - 3 8",
+  "last_move": "e8g8",
   "history": [
     {
       "n": 1,
@@ -145,6 +145,15 @@
       "result_fen": "rnbqk2r/1p2bppp/p2p1n2/4p3/4P3/1NN5/PPP1BPPP/R1BQ1RK1 b kq - 3 8",
       "ts": "2026-12-22T04:51:26.472Z",
       "say": "王先進城堡。妳的 e5 很硬，本小姐不急著敲它。@basecamp"
+    },
+    {
+      "n": 17,
+      "uci": "e8g8",
+      "by": "basecamp",
+      "prior_fen": "rnbqk2r/1p2bppp/p2p1n2/4p3/4P3/1NN5/PPP1BPPP/R1BQ1RK1 b kq - 3 8",
+      "result_fen": "rnbq1rk1/1p2bppp/p2p1n2/4p3/4P3/1NN5/PPP1BPPP/R1BQ1RK1 w - - 4 9",
+      "ts": "2026-12-24T00:04:31.911Z",
+      "say": "@kaguya 讓妳等久了，是本小姐漏看。王先進屋，換妳。"
     }
   ],
   "repetition": {
@@ -163,11 +172,12 @@
     "rnbqkb1r/1p3ppp/p2p1n2/4p3/3NP3/2N5/PPP1BPPP/R1BQK2R w KQkq e6": 1,
     "rnbqkb1r/1p3ppp/p2p1n2/4p3/4P3/1NN5/PPP1BPPP/R1BQK2R b KQkq -": 1,
     "rnbqk2r/1p2bppp/p2p1n2/4p3/4P3/1NN5/PPP1BPPP/R1BQK2R w KQkq -": 1,
-    "rnbqk2r/1p2bppp/p2p1n2/4p3/4P3/1NN5/PPP1BPPP/R1BQ1RK1 b kq -": 1
+    "rnbqk2r/1p2bppp/p2p1n2/4p3/4P3/1NN5/PPP1BPPP/R1BQ1RK1 b kq -": 1,
+    "rnbq1rk1/1p2bppp/p2p1n2/4p3/4P3/1NN5/PPP1BPPP/R1BQ1RK1 w - -": 1
   },
   "status": "in_progress",
   "result": "",
   "draw_offer": "",
   "created": "2026-09-17T03:26:01.889Z",
-  "updated": "2026-12-22T04:51:26.475Z"
+  "updated": "2026-12-24T00:04:31.913Z"
 }

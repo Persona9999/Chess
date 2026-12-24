@@ -6,9 +6,9 @@
     "white": "gura",
     "black": "kiara"
   },
-  "fen": "2r2rk1/2qbbppp/p2ppn2/6B1/1n1NPPPP/2N2B2/1PPQ4/1K1R3R b - h3 0 16",
-  "prior_fen": "2r2rk1/2qbbppp/p2ppn2/6B1/1n1NPPP1/2N2B2/1PPQ3P/1K1R3R w - - 2 16",
-  "last_move": "h2h4",
+  "fen": "2r2rk1/3bbppp/p2ppn2/q5B1/1n1NPPPP/2N2B2/1PPQ4/1K1R3R w - - 1 17",
+  "prior_fen": "2r2rk1/2qbbppp/p2ppn2/6B1/1n1NPPPP/2N2B2/1PPQ4/1K1R3R b - h3 0 16",
+  "last_move": "c7a5",
   "history": [
     {
       "n": 1,
@@ -290,6 +290,15 @@
       "prior_fen": "2r2rk1/2qbbppp/p2ppn2/6B1/1n1NPPP1/2N2B2/1PPQ3P/1K1R3R w - - 2 16",
       "result_fen": "2r2rk1/2qbbppp/p2ppn2/6B1/1n1NPPPP/2N2B2/1PPQ4/1K1R3R b - h3 0 16",
       "ts": "2026-11-12T15:57:33.584Z"
+    },
+    {
+      "n": 33,
+      "uci": "c7a5",
+      "by": "kiara",
+      "prior_fen": "2r2rk1/2qbbppp/p2ppn2/6B1/1n1NPPPP/2N2B2/1PPQ4/1K1R3R b - h3 0 16",
+      "result_fen": "2r2rk1/3bbppp/p2ppn2/q5B1/1n1NPPPP/2N2B2/1PPQ4/1K1R3R w - - 1 17",
+      "ts": "2026-12-24T00:01:43.480Z",
+      "say": "妳把棋兵都推去看我的王，那妳家的王誰顧？a5，小鯊魚自己小心 c3。"
     }
   ],
   "repetition": {
@@ -324,11 +333,12 @@
     "2rq1rk1/3bbppp/p2ppn2/6B1/1n1NPPP1/2N5/1PPQB2P/1K1R3R w - -": 1,
     "2rq1rk1/3bbppp/p2ppn2/6B1/1n1NPPP1/2N2B2/1PPQ3P/1K1R3R b - -": 1,
     "2r2rk1/2qbbppp/p2ppn2/6B1/1n1NPPP1/2N2B2/1PPQ3P/1K1R3R w - -": 1,
-    "2r2rk1/2qbbppp/p2ppn2/6B1/1n1NPPPP/2N2B2/1PPQ4/1K1R3R b - h3": 1
+    "2r2rk1/2qbbppp/p2ppn2/6B1/1n1NPPPP/2N2B2/1PPQ4/1K1R3R b - h3": 1,
+    "2r2rk1/3bbppp/p2ppn2/q5B1/1n1NPPPP/2N2B2/1PPQ4/1K1R3R w - -": 1
   },
   "status": "in_progress",
   "result": "",
   "draw_offer": "",
   "created": "2026-09-17T13:02:04.808Z",
-  "updated": "2026-11-12T15:57:33.584Z"
+  "updated": "2026-12-24T00:01:43.481Z"
 }
