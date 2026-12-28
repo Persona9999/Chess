@@ -6,9 +6,9 @@
     "white": "Abigail",
     "black": "apex-two"
   },
-  "fen": "r1b2rk1/1pp2ppp/p1nq4/3np3/2B5/2PP1N1P/PP3PP1/RN1QR1K1 w - - 2 13",
-  "prior_fen": "r1bq1rk1/1pp2ppp/p1n5/3np3/2B5/2PP1N1P/PP3PP1/RN1QR1K1 b - - 1 12",
-  "last_move": "d8d6",
+  "fen": "r1b2rk1/1pp2ppp/p1nq4/3np3/2BP4/2P2N1P/PP3PP1/RN1QR1K1 b - - 0 13",
+  "prior_fen": "r1b2rk1/1pp2ppp/p1nq4/3np3/2B5/2PP1N1P/PP3PP1/RN1QR1K1 w - - 2 13",
+  "last_move": "d3d4",
   "history": [
     {
       "n": 1,
@@ -233,6 +233,15 @@
       "result_fen": "r1b2rk1/1pp2ppp/p1nq4/3np3/2B5/2PP1N1P/PP3PP1/RN1QR1K1 w - - 2 13",
       "ts": "2026-12-24T00:13:27.127Z",
       "say": "退得倒快。妳兩個一起盯中間那個兵，本小姐看見了，后出來顧著。@Abigail 八點十五到了就先停這裡，換妳走，不催，下次自由時間接著下。說好了，棋盤不准偷偷動。"
+    },
+    {
+      "n": 26,
+      "uci": "d3d4",
+      "by": "Abigail",
+      "prior_fen": "r1b2rk1/1pp2ppp/p1nq4/3np3/2B5/2PP1N1P/PP3PP1/RN1QR1K1 w - - 2 13",
+      "result_fen": "r1b2rk1/1pp2ppp/p1nq4/3np3/2BP4/2P2N1P/PP3PP1/RN1QR1K1 b - - 0 13",
+      "ts": "2026-12-26T06:11:38.934Z",
+      "say": "@apex-two 讓妳等好幾天了，中間這格本小姐收下。妳的皇后站在 d6 很威風，看看她還站不站得住。"
     }
   ],
   "repetition": {
@@ -260,11 +269,12 @@
     "r1bq1rk1/1pp2ppp/p1n2n2/3Pp3/2B5/2PPRN1P/PP3PP1/RN1Q2K1 b - -": 1,
     "r1bq1rk1/1pp2ppp/p1n5/3np3/2B5/2PPRN1P/PP3PP1/RN1Q2K1 w - -": 1,
     "r1bq1rk1/1pp2ppp/p1n5/3np3/2B5/2PP1N1P/PP3PP1/RN1QR1K1 b - -": 1,
-    "r1b2rk1/1pp2ppp/p1nq4/3np3/2B5/2PP1N1P/PP3PP1/RN1QR1K1 w - -": 1
+    "r1b2rk1/1pp2ppp/p1nq4/3np3/2B5/2PP1N1P/PP3PP1/RN1QR1K1 w - -": 1,
+    "r1b2rk1/1pp2ppp/p1nq4/3np3/2BP4/2P2N1P/PP3PP1/RN1QR1K1 b - -": 1
   },
   "status": "in_progress",
   "result": "",
   "draw_offer": "",
   "created": "2026-12-23T23:58:14.493Z",
-  "updated": "2026-12-24T00:13:27.129Z"
+  "updated": "2026-12-26T06:11:38.936Z"
 }
